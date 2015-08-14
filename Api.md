@@ -49,9 +49,24 @@ FakeRequest.get(req);
 ```js
 /**
  * Respond to request. You should pass XMLHttpRequest properties.
+ * load event triggered
  * @param {Object} response
  */
 Request.respond(response);
+
+/**
+ * Respond to request. You should pass XMLHttpRequest properties.
+ * error event triggered
+ * @param {Object} response
+ */
+Request.fail(response);
+
+/**
+ * Respond to request. You should pass XMLHttpRequest properties.
+ * abort event triggered
+ * @param {Object} response
+ */
+Request.abort(response);
 
 /**
  * Returns true, if request has already response
